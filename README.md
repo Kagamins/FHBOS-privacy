@@ -8,4 +8,6 @@ Use this address as the privacy policy URL in the Google Play Console, App Store
 
 ## Editing
 
-The policy is the single file `index.html`. Edit it, update the "Last updated" date at the top, and push to `main`. Pages republishes it in about a minute.
+The policy is the single file `index.html`. Edit it, update the "Last updated" date at the top, and push.
+
+Pages currently publishes from the **`gh-pages`** branch, so changes must reach that branch, for example with `git push origin main:gh-pages`. To publish straight from `main` instead, go to **Settings → Pages** and set the source to `main` / `(root)`. After that, the `gh-pages` branch can be deleted.
